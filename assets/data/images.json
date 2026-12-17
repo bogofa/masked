@@ -1,0 +1,128 @@
+{
+  "easy": [
+    {
+      "bgImageName": "Starlight Fox Hero",
+      "bgImagePath": "assets/coloring/classic/hero_fox.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Phoenix Spark Hero",
+      "bgImagePath": "assets/coloring/classic/hero_phoenix.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Dino Ranger Hero",
+      "bgImagePath": "assets/coloring/classic/hero_dino.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Hero Mask Shield",
+      "bgImagePath": "assets/coloring/classic/hero_shield.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Masked Hero Kitten",
+      "bgImagePath": "assets/coloring/classic/cute_hero_cat.png",
+      "subcategory": "Cute Animals"
+    },
+    {
+      "bgImageName": "Rainbow Sky & Sun",
+      "bgImagePath": "assets/coloring/classic/rainbow_sky.png",
+      "subcategory": "Magic World"
+    },
+    {
+      "bgImageName": "Starlight Rocket",
+      "bgImagePath": "assets/coloring/classic/space_rocket.png",
+      "subcategory": "Space Adventure"
+    },
+    {
+      "bgImageName": "Friendly Buddy Bot",
+      "bgImagePath": "assets/coloring/classic/friendly_robot.png",
+      "subcategory": "Robots & Tech"
+    }
+  ],
+  "hard": [
+    {
+      "bgImageName": "Midnight Heroes Squad",
+      "bgImagePath": "assets/coloring/classic/hero_squad.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Phoenix Spark Flight",
+      "bgImagePath": "assets/coloring/classic/hero_phoenix.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Dino Ranger Adventure",
+      "bgImagePath": "assets/coloring/classic/hero_dino.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Starlight Rooftop Watch",
+      "bgImagePath": "assets/coloring/classic/hero_fox.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Moonlight Castle",
+      "bgImagePath": "assets/coloring/classic/magic_castle.png",
+      "subcategory": "Magic World"
+    },
+    {
+      "bgImageName": "Cosmic Rocket Mission",
+      "bgImagePath": "assets/coloring/classic/space_rocket.png",
+      "subcategory": "Space Adventure"
+    },
+    {
+      "bgImageName": "Turbo Buddy Bot",
+      "bgImagePath": "assets/coloring/classic/friendly_robot.png",
+      "subcategory": "Robots & Tech"
+    },
+    {
+      "bgImageName": "Super Kitten Emblem",
+      "bgImagePath": "assets/coloring/classic/cute_hero_cat.png",
+      "subcategory": "Cute Animals"
+    }
+  ],
+  "number": [
+    {
+      "bgImageName": "Starlight Fox Leap",
+      "bgImagePath": "assets/coloring/number/num_hero_fox.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Midnight Heroes Trio",
+      "bgImagePath": "assets/coloring/number/num_hero_trio.png",
+      "subcategory": "Midnight Heroes"
+    },
+    {
+      "bgImageName": "Fox Goggles Emblem",
+      "bgImagePath": "assets/coloring/number/num_emblem_fox.png",
+      "subcategory": "Hero Emblems"
+    },
+    {
+      "bgImageName": "Phoenix Wing Emblem",
+      "bgImagePath": "assets/coloring/number/num_emblem_phoenix.png",
+      "subcategory": "Hero Emblems"
+    },
+    {
+      "bgImageName": "Dino Crest Emblem",
+      "bgImagePath": "assets/coloring/number/num_emblem_dino.png",
+      "subcategory": "Hero Emblems"
+    },
+    {
+      "bgImageName": "Midnight City Skyline",
+      "bgImagePath": "assets/coloring/number/num_midnight_city.png",
+      "subcategory": "Night Scenes"
+    },
+    {
+      "bgImageName": "Mosaic Space Dragon",
+      "bgImagePath": "assets/coloring/number/num_mosaic_dragon.png",
+      "subcategory": "Magic World"
+    },
+    {
+      "bgImageName": "Neon Art Studio Badge",
+      "bgImagePath": "assets/coloring/number/num_art_studio.png",
+      "subcategory": "Hero Emblems"
+    }
+  ]
+}

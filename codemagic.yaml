@@ -1,0 +1,56 @@
+workflows:
+  ios-appstore:
+    name: Midnight Heroes Coloring Book iOS App Store
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      # Replace with your App Store Connect API key integration name in Codemagic
+      app_store_connect: "<API key name>"
+    environment:
+      groups:
+        # Optional: release builds already default to the production iOS
+        # rewarded and interstitial unit IDs; add this group to override IDs.
+        - admob
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.midnightheroes.coloringbook
+      vars:
+        # App Store Connect numeric app ID
+        APP_STORE_APPLE_ID: "6848832179"
+        ADMOB_IOS_APP_ID: "ca-app-pub-6687779687898901~4045230670"
+      flutter: 3.47.4
+      xcode: latest
+      cocoapods: default
+    scripts:
+      - name: Disable Swift Package Manager for CocoaPods build
+        script: |
+          flutter config --no-enable-swift-package-manager
+      - name: Get Flutter packages
+        script: |
+          flutter pub get
+      - name: Configure iOS AdMob App ID
+        script: |
+          [ -n "$ADMOB_IOS_APP_ID" ] && echo "ADMOB_IOS_APP_ID=$ADMOB_IOS_APP_ID" > ios/Flutter/AdMob.xcconfig || true
+      - name: Install CocoaPods dependencies
+        script: |
+          cd ios && pod install --repo-update
+      - name: Set up code signing settings on Xcode project
+        script: |
+          xcode-project use-profiles
+      - name: Build IPA for App Store Connect
+        script: |
+          DEFINES=""
+          [ -n "$ADMOB_IOS_REWARDED_ID" ] && DEFINES="$DEFINES --dart-define=ADMOB_IOS_REWARDED_ID=$ADMOB_IOS_REWARDED_ID"
+          [ -n "$ADMOB_IOS_INTERSTITIAL_ID" ] && DEFINES="$DEFINES --dart-define=ADMOB_IOS_INTERSTITIAL_ID=$ADMOB_IOS_INTERSTITIAL_ID"
+          flutter build ipa --release \
+            --build-name=2.0.0 \
+            --build-number=$(($(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID") + 1)) \
+            --export-options-plist=/Users/builder/export_options.plist \
+            $DEFINES
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - /tmp/xcodebuild_logs/*.log
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

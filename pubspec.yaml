@@ -1,0 +1,40 @@
+name: pj_masks_coloring_book
+description: "Midnight Heroes Coloring Book — Original Kid-Friendly Cartoon Coloring Adventure."
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: ^3.13.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.2
+  shared_preferences: ^2.3.3
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  image: ^4.3.0
+  share_plus: ^10.1.3
+  url_launcher: ^6.3.1
+  google_mobile_ads: ^9.3.0
+  in_app_review: ^2.0.12
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  config:
+    enable-swift-package-manager: false
+  assets:
+    - assets/data/images.json
+    - assets/images/
+    - assets/coloring/classic/
+    - assets/coloring/number/
+  fonts:
+    - family: CarterOne
+      fonts:
+        - asset: assets/fonts/carterone.ttf
